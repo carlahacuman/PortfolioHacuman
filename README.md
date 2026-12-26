@@ -1,5 +1,15 @@
 # React + TypeScript + Vite
 
+## Contact form setup (EmailJS)
+
+The contact form sends submissions to Carla through EmailJS. To enable it:
+
+1. Create an EmailJS email service and template. Set the template recipient to `nuevo.carla4@gmail.com`, and use `{{from_name}}`, `{{from_email}}`, `{{reply_to}}`, and `{{message}}` for the visitor's details.
+2. Copy `.env.example` to `.env.local` and replace its placeholder values with your EmailJS service ID, template ID, and public key.
+3. Restart the development server. For deployment, add the same `VITE_EMAILJS_*` variables to your hosting provider's environment settings.
+
+Restrict the EmailJS allowed origins to your local development host and deployed portfolio domain.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

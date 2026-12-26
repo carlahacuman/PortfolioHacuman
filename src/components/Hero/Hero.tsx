@@ -8,13 +8,13 @@ const Hero: React.FC = () => {
       <div className="container hero-container">
         <div className="hero-content">
           <h1>Carla N. Hacuman</h1>
-          <p className="subtitle">IT Driven Professional | Web Developer & Designer</p>
+          <p className="subtitle">IT Graduate | Web Developer | Graphic Design &amp; Quality Control</p>
           <p className="description">
-            Building modern, functional, and visually appealing web experiences with a passion for clean code and user-centric design.
+            An IT graduate with experience in web development, graphic design, and quality control. Passionate about creating functional, visually appealing designs and continuously learning new skills. Detail-oriented, adaptable, and always eager to take on new challenges.
           </p>
           <div className="hero-btns">
             <a href="#projects" className="btn">View My Work</a>
-            <a href="#contact" className="btn btn-outline">Contact Me</a>
+            <a href="#contact" className="btn">Contact Me</a>
           </div>
         </div>
         <div className="hero-image-container">

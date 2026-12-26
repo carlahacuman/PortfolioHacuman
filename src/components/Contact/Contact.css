@@ -24,6 +24,19 @@
   font-size: 1.1rem;
 }
 
+.info-list a {
+  color: inherit;
+  text-decoration-color: var(--primary-color);
+  text-underline-offset: 0.2em;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease;
+}
+
+.info-list a:hover,
+.info-list a:focus-visible {
+  color: var(--primary-color);
+}
+
 .contact-form {
   background-color: var(--bg-alt);
   padding: 3rem;
@@ -57,6 +70,25 @@
 .form-group textarea:focus {
   outline: none;
   border-color: var(--primary-color);
+}
+
+.contact-form .btn:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.contact-form-status {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-form-status[data-status="success"] {
+  color: #38a169;
+}
+
+.contact-form-status[data-status="error"] {
+  color: #e57373;
 }
 
 @media (max-width: 768px) {

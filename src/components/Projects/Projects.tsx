@@ -1,5 +1,10 @@
 import React from 'react';
 import './Projects.css';
+import infarmImage from '../../assets/infarm.jpg';
+import jobMatchingImage from '../../assets/job-matching.jpg';
+import emailMarketingImage from '../../assets/email-marketing.jpg';
+import coachingImage from '../../assets/coaching.jpg';
+import subdivisionImage from '../../assets/subdivision.jpg';
 
 const Projects: React.FC = () => {
   const projects = [
@@ -9,6 +14,7 @@ const Projects: React.FC = () => {
       type: 'Capstone Project',
       description: 'An innovative agricultural platform designed to streamline farm management and monitoring, developed as a final year capstone project.',
       tech: ['React', 'Web Systems', 'UI/UX'],
+      image: infarmImage,
     },
     {
       id: 2,
@@ -16,6 +22,7 @@ const Projects: React.FC = () => {
       type: 'Internship Project',
       description: 'Developed a sophisticated job matching interface to connect job seekers with potential employers efficiently.',
       tech: ['Frontend Development', 'API Integration', 'UI Components'],
+      image: jobMatchingImage,
     },
     {
       id: 3,
@@ -23,6 +30,7 @@ const Projects: React.FC = () => {
       type: 'Internship Project',
       description: 'Created a user-friendly web application for managing and executing email marketing campaigns, focusing on dashboard usability.',
       tech: ['React', 'Dashboard Design', 'Email Systems'],
+      image: emailMarketingImage,
     },
     {
       id: 4,
@@ -30,6 +38,7 @@ const Projects: React.FC = () => {
       type: 'Internship Project',
       description: 'A dedicated platform for managing coaching schedules, client progress, and communication during my internship.',
       tech: ['Web Development', 'Management Tools', 'UI/UX'],
+      image: coachingImage,
     },
     {
       id: 5,
@@ -37,6 +46,7 @@ const Projects: React.FC = () => {
       type: 'School Project',
       description: 'A comprehensive booking and management system for subdivision lots and amenities, developed as a key academic project.',
       tech: ['System Design', 'Frontend Development', 'Database'],
+      image: subdivisionImage,
     },
   ];
 
@@ -48,6 +58,11 @@ const Projects: React.FC = () => {
           {projects.map((project) => (
             <div key={project.id} className="project-card">
               <div className="project-placeholder">
+                <img
+                  className="project-image"
+                  src={project.image}
+                  alt={`${project.title} project`}
+                />
                 <span className="project-type">{project.type}</span>
               </div>
               <div className="project-info">
