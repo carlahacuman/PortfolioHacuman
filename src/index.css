@@ -58,6 +58,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
   overflow-x: hidden;
   width: 100%;
   position: relative;
@@ -80,9 +81,13 @@ html {
   padding: 0 2.5rem;
 }
 
+section {
+  scroll-margin-top: 4.5rem;
+}
+
 @media (max-width: 768px) {
   .container {
-    padding: 0 1.5rem;
+    padding: 0 1.25rem;
   }
 }
 
@@ -181,7 +186,9 @@ h2::after {
 
 @media (max-width: 768px) {
   h2 {
-    font-size: 2rem;
+    font-size: clamp(1.75rem, 7vw, 2rem);
+    margin-bottom: 2rem;
+    padding-bottom: 0.7rem;
   }
   
   section {

@@ -29,10 +29,10 @@ const Header: React.FC<HeaderProps> = ({ theme, onToggleTheme }) => {
       <nav className="container nav">
         <div className="logo">
           <a href="#home" onClick={closeMenu}>
-            CH<span className="dot">.</span>
+            CH
           </a>
         </div>
-        <ul className={`nav-links ${menuOpen ? 'active' : ''}`}>
+        <ul id="primary-navigation" className={`nav-links ${menuOpen ? 'active' : ''}`}>
           <li><a href="#home" onClick={closeMenu}>Home</a></li>
           <li><a href="#about" onClick={closeMenu}>About</a></li>
           <li><a href="#experience" onClick={closeMenu}>Experience</a></li>
@@ -62,8 +62,11 @@ const Header: React.FC<HeaderProps> = ({ theme, onToggleTheme }) => {
         </button>
         <button 
           className={`nav-toggle ${menuOpen ? 'open' : ''}`} 
+          type="button"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
         >
           <span className="hamburger-line"></span>
           <span className="hamburger-line"></span>

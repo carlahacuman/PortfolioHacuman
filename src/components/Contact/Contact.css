@@ -94,10 +94,23 @@
 @media (max-width: 768px) {
   .contact-wrapper {
     grid-template-columns: 1fr;
-    gap: 2.5rem;
+    gap: 2rem;
   }
   
   .contact-form {
-    padding: 1.5rem;
+    padding: 1.25rem;
+  }
+
+  .contact-info h3 {
+    font-size: 1.5rem;
+  }
+
+  .contact-info p,
+  .info-list li {
+    font-size: 1rem;
+  }
+
+  .contact-form .btn {
+    width: 100%;
   }
 }

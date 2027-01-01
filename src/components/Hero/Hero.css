@@ -219,12 +219,12 @@
 @media (max-width: 768px) {
   .hero {
     min-height: auto;
-    padding-top: 6rem;
-    padding-bottom: 1.5rem;
+    padding-top: 5.5rem;
+    padding-bottom: 2.5rem;
   }
 
   .hero h1 {
-    font-size: 2.2rem;
+    font-size: clamp(1.9rem, 8vw, 2.2rem);
     line-height: 1.12;
   }
   
@@ -234,7 +234,7 @@
   }
 
   .hero .description {
-    font-size: 1.05rem;
+    font-size: 1rem;
     margin-bottom: 1.5rem;
   }
   
@@ -245,17 +245,18 @@
   }
 
   .hero-btns .btn {
-    min-width: 10rem;
+    width: min(100%, 18rem);
     text-align: center;
   }
 
   .hero-container {
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
+    gap: 1.25rem;
   }
 
   .hero-image-container {
-    min-height: 280px;
+    order: -1;
+    min-height: 250px;
+    margin-top: 0;
   }
 
   .hero-card-floating {
